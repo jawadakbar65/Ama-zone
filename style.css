@@ -1,0 +1,50 @@
+* {
+    margin: 0;
+    font-family: 'Gill Sans';
+    border: border-box;
+}
+
+.navbar {
+    height: 60px;
+    background-color: #000;
+    color: white;
+    display: flex;
+    align-items: center;
+}
+
+.nav-logo{
+    height: 50px;
+    width: 100px;
+}
+
+.logo {
+    background-image: url( amazon_logo\ 1.webp);
+    background-size: cover;
+    height: 50px;
+    width: 100%;
+}
+
+.nav-logo{
+    border: 1.5px solid transparent;
+}
+
+.nav-logo:hover{
+    border: 1.5px solid white;
+
+}
+
+.add-first{
+    color: yellowgreen;
+    font-size: 0.85rem;
+    margin-left: 15px;
+}
+
+.add-sec{
+    color: blue;
+    font-size: 1rem;
+}
+
+.add_icon{
+    display: flex;
+    align-items: center;
+}
